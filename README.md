@@ -1,14 +1,14 @@
-# 내 첫 깃 연습 프로젝트 🎉
+# My First Git Practice Project 🎉
 
-안녕하세요! 이건 제가 깃이랑 깃허브를 배우려고 만든 연습 프로젝트예요.
+Hello! This is a practice project I made to learn Git and GitHub.
 
-## 무엇을 배우고 있나요?
+## What am I learning?
 
-- git init (마법 카메라 켜기)
-- git add (사진 찍을 준비)
-- git commit (찰칵! 사진 찍기)
-- git push (깃허브에 올리기)
+- git init (turn on the magic camera)
+- git add (get ready to take a photo)
+- git commit (click! take the photo)
+- git push (upload to GitHub)
 
-## 만든 사람
+## Made by
 
 irene-fortis 🧑‍💻
